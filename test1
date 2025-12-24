@@ -1,0 +1,25 @@
+# user&group&permissions
+
+groupadd dev
+useradd amira
+passwd amira
+         #=2222
+usermod -aG dev amira
+id amira
+
+mkdir /data
+ls -ld /data
+
+chown root:dev /data  
+ls -ld /data
+chmod 770 /data  #can edit
+ls -ld /data
+
+#SGIG
+chmod g+s /data
+ls -ld /data
+#test
+su - amira
+touch /data/file1
+ls -ld /data/file1
+       #rw-rw----amira dev file1
